@@ -4,6 +4,12 @@
  "itemCornerRadius": 10,
  "banners": [
   {
+   "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.notchisland/banner.png",
+   "title": "Notch Island",
+   "package": "com.devcodex.notchisland",
+   "hideShadow": false
+  },
+  {
    "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.standby/banner.png",
    "title": "StandBy",
    "package": "com.devcodex.standby",

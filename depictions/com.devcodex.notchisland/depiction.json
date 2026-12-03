@@ -1,0 +1,58 @@
+{
+ "minVersion": "0.4",
+ "class": "DepictionTabView",
+ "headerImage": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.notchisland/banner.png",
+ "tintColor": "#BF5AF2",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "Details",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "A Dynamic Island for the notch. A black pill grows out of the notch when something is happening, then tucks back in.\n\n- **Now Playing**: the album art beside the notch and moving bars in the song's color. Tap it for a card with the song, progress and play/pause, back and next.\n- **Charging**: a green bolt and your battery level when you plug in.\n- **Silent Switch**: a bell for Ring or Silent, in place of iOS's ringer banner.\n- A soft glow in the album's or alert's color, and it works on the lock screen too (both optional).\n- Hides in landscape and while StandBy shows.\n\nSettings \u203a Notch Island, with a Preview button. Every setting applies live, no respring. The notch size comes from iOS itself; made and tested on the iPhone XR, other notched iPhones are untested.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version",
+     "text": "0.1.0"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer",
+     "text": "devcodex"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Tested on",
+     "text": "iPhone XR, iOS 16.6, Dopamine (rootless)"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Package",
+     "text": "com.devcodex.notchisland"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "Changelog",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.1.0 \u00b7 2026-12-03",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- First public release: now playing with a media card, charging and the silent switch.",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}

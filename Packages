@@ -1,3 +1,22 @@
+Package: com.devcodex.notchisland
+Name: Notch Island
+Description: A Dynamic Island-style pill that grows out of the notch: now playing with controls, charging and the silent switch.
+Maintainer: devcodex
+Author: devcodex
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 500
+Filename: debs/com.devcodex.notchisland_0.1.0_iphoneos-arm64.deb
+Size: 50480
+MD5sum: 61684495bca12c3b5cbc6dcaf5cccf55
+SHA1: 735c473cc4880badae70727399e61da6d90cc370
+SHA256: 50ec6412c2c25ac66b7e74f8d38a7aa863929f28eacddebea5b9ffaed191b1e5
+Icon: https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.notchisland/icon.png
+Depiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.notchisland/
+SileoDepiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.notchisland/depiction.json
+
 Package: com.devcodex.standby
 Name: StandBy
 Description: A bedside clock while your iPhone charges on its side: big clock, now playing with controls or battery, night mode, and the screen stays awake.
@@ -6,13 +25,13 @@ Author: devcodex
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
 Architecture: iphoneos-arm64
-Version: 0.1.1
+Version: 0.1.2
 Installed-Size: 508
-Filename: debs/com.devcodex.standby_0.1.1_iphoneos-arm64.deb
-Size: 53488
-MD5sum: 503e81db64609223ecf36567d27c796e
-SHA1: 2349bc4ffb5a065873c1e11c39078eddf56b6351
-SHA256: 9e885540324eba91d6a4603f999b69d21c79d19c3820a7bc11eed83024c863b2
+Filename: debs/com.devcodex.standby_0.1.2_iphoneos-arm64.deb
+Size: 54956
+MD5sum: 859fec7c36e9f74ee7b47e8421d25b96
+SHA1: 6827bdd7f9fa37ceb60486198655579b4be36265
+SHA256: c1e8f31ab5c65491db0141bd0a11cd4ea47848fc375066210a7b164f2c95707b
 Icon: https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.standby/icon.png
 Depiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.standby/
 SileoDepiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.standby/depiction.json
