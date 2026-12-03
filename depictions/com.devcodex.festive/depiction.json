@@ -1,0 +1,85 @@
+{
+ "minVersion": "0.4",
+ "class": "DepictionTabView",
+ "headerImage": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.festive/banner.png",
+ "tintColor": "#FF453A",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "Details",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Christmas for your iPhone.\n\n- **Lights**: a string of bulbs across the top of the screen, draped under the notch. Steady, Twinkle, Chase or Glow, in Classic, Warm White, Red & Green or Blue & White, with brightness and speed settings. On the lock screen and home screen, apps optional. Hidden in landscape and while StandBy shows.\n- **Icon decorations**: a Santa hat, glass ornament, candy cane, holly sprig or gift bow on the corner of every app icon. **Mix** gives each app its own, and it stays the same after a respring; or pick one style for all. Choose the corner and size, and whether the dock gets them too. Your icons themselves aren't changed.\n- **Countdown**: the days until Christmas at the bottom of the lock screen, \"Merry Christmas!\" on the 25th, then the days until New Year.\n- **Holiday Season Only** (on by default): everything shows from December 1 to January 1.\n\nSettings \u203a Festive. Every setting applies live, no respring.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 12,
+     "itemSize": "{506, 160}",
+     "screenshots": [
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.festive/screenshots/1-lights.png",
+       "accessibilityText": "Classic lights across the top of the screen"
+      },
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.festive/screenshots/2-decorations.png",
+       "accessibilityText": "Mix: every app gets its own decoration (snow from Snowfall)"
+      },
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.festive/screenshots/3-countdown.png",
+       "accessibilityText": "The countdown on the lock screen"
+      },
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.festive/screenshots/4-red-green.png",
+       "accessibilityText": "Red & Green lights"
+      },
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.festive/screenshots/5-blue-white.png",
+       "accessibilityText": "Blue & White lights"
+      }
+     ]
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version",
+     "text": "0.1.2"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer",
+     "text": "devcodex"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Tested on",
+     "text": "iPhone XR, iOS 16.6, Dopamine (rootless)"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Package",
+     "text": "com.devcodex.festive"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "Changelog",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.1.2 \u00b7 2026-12-03",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- First public release: lights, icon decorations (hats, ornaments, candy canes, holly and bows, mixed per app) and the Christmas countdown.",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snowfall</title><style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;
+ background:#05060c;color:#e9ecf5}
+main{max-width:720px;margin:0 auto;padding:28px 20px 64px}
+a{color:var(--tint,#64D2FF);text-decoration:none}
+.hero{border-radius:22px;overflow:hidden;background:#0b1020;margin-bottom:22px}
+.hero img{display:block;width:100%}
+.head{display:flex;align-items:center;gap:16px;margin:6px 0 18px}
+.head img{width:72px;height:72px;border-radius:17px}
+.head h1{margin:0;font-size:26px}
+.head p{margin:2px 0 0;color:#9aa3b8}
+.buttons{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 26px}
+.btn{display:inline-block;padding:11px 18px;border-radius:12px;background:var(--tint,#30D158);color:#04110a;
+ font-weight:600}
+.btn.alt{background:#1a2033;color:#e9ecf5}
+.card{display:flex;gap:14px;align-items:center;padding:14px;border-radius:16px;background:#0d1222;
+ margin-bottom:12px;color:inherit}
+.card img{width:58px;height:58px;border-radius:13px;flex:none}
+.card b{display:block}
+.card span{color:#9aa3b8;font-size:14px}
+.url{font-family:ui-monospace,Menlo,monospace;background:#0d1222;padding:10px 12px;border-radius:10px;
+ word-break:break-all;color:#c8d0e4}
+table{width:100%;border-collapse:collapse;margin-top:18px}
+td{padding:9px 0;border-top:1px solid #1a2033}
+td:first-child{color:#9aa3b8;width:38%}
+h2{margin-top:30px;font-size:19px}
+footer{margin-top:40px;color:#5d667c;font-size:13px}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:6px 0 14px;margin:18px 0 4px;scroll-snap-type:x mandatory}
+.shots figure{margin:0;flex:none;scroll-snap-align:start;width:min-content}
+.shots img{display:block;max-width:80vw;height:auto;border-radius:18px;border:1px solid #ffffff18;
+ background:#0b1020}
+code{font-family:ui-monospace,Menlo,monospace;font-size:.88em;background:#0d1222;padding:1px 5px;border-radius:5px}
+.shots figcaption{font-size:13px;color:#9aa3b8;margin-top:7px}
+</style></head>
+<body style="--tint:#64D2FF"><main>
+<div class="hero"><img src="https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.snowfall/banner.png" alt=""></div>
+<div class="head"><img src="https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.snowfall/icon.png" alt="">
+<div><h1>Snowfall</h1><p>Falling snow that builds up on your lock screen, dock and app icons</p></div></div>
+<p>Snow over your lock screen and home screen, drawn by iOS&#x27;s own particle engine (Core Animation).</p>
+<ul><li><strong>Snowflakes</strong>: Realistic, Crystals, Soft or Sparkle, in White, Icy Blue, Lavender, Gold, Pink or Rainbow, with an optional glow. <strong>Depth Effect</strong> adds small, slow flakes far away and big, soft ones close up.</li><li><strong>Amount, size, variety and opacity</strong>: from a few flakes to a blizzard.</li><li><strong>Motion</strong>: fall speed, wind to the left or right, gusts, sway and spin.</li><li><strong>Build-up</strong>: snow piles up along the bottom of the lock screen while it&#x27;s showing. On the home screen it builds along the bottom, on the dock and on top of every app icon (each app&#x27;s snow cap has its own shape), then melts slowly while you&#x27;re in an app. Each part has its own switch, plus Pile Height and Build-Up Speed.</li><li><strong>Where</strong>: lock screen and home screen, apps optional. Touches pass straight through. Hidden in landscape and while StandBy shows.</li><li><strong>Battery</strong>: pauses in Low Power Mode. <strong>Winter Only</strong> limits the snow to December through February.</li></ul>
+<p>Settings › Snowfall. Every setting applies live, no respring.</p>
+<div class="shots"><figure><img src="https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.snowfall/screenshots/1-lock-screen.png" alt="Snow on the lock screen, piling up along the bottom" width="275" height="420" loading="lazy"><figcaption>Snow on the lock screen, piling up along the bottom</figcaption></figure><figure><img src="https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.snowfall/screenshots/2-home-screen.png" alt="Snow builds up on every app icon and the dock (decorations from Festive)" width="307" height="420" loading="lazy"><figcaption>Snow builds up on every app icon and the dock (decorations from Festive)</figcaption></figure><figure><img src="https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.snowfall/screenshots/3-settings.png" alt="Settings › Snowfall" width="257" height="420" loading="lazy"><figcaption>Settings › Snowfall</figcaption></figure></div>
+<table><tr><td>Version</td><td>0.2.0</td></tr><tr><td>Developer</td><td>devcodex</td></tr><tr><td>Tested on</td><td>iPhone XR, iOS 16.6, Dopamine (rootless)</td></tr><tr><td>Package</td><td>com.devcodex.snowfall</td></tr></table>
+
+<h2>Changelog</h2><h3>0.2.0 · 2026-12-03</h3><ul><li>First public release.</li><li>Snow builds up on the home screen too: along the bottom, on the dock and on every app icon. It melts slowly while you&#x27;re in an app.</li><li>New Build-Up Speed setting.</li></ul>
+<footer>devcodex · <a href="https://astroverse4223-lab.github.io/devcodex/">repository</a></footer>
+</main></body></html>

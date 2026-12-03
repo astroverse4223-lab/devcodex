@@ -1,0 +1,77 @@
+{
+ "minVersion": "0.4",
+ "class": "DepictionTabView",
+ "headerImage": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.snowfall/banner.png",
+ "tintColor": "#64D2FF",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "Details",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Snow over your lock screen and home screen, drawn by iOS's own particle engine (Core Animation).\n\n- **Snowflakes**: Realistic, Crystals, Soft or Sparkle, in White, Icy Blue, Lavender, Gold, Pink or Rainbow, with an optional glow. **Depth Effect** adds small, slow flakes far away and big, soft ones close up.\n- **Amount, size, variety and opacity**: from a few flakes to a blizzard.\n- **Motion**: fall speed, wind to the left or right, gusts, sway and spin.\n- **Build-up**: snow piles up along the bottom of the lock screen while it's showing. On the home screen it builds along the bottom, on the dock and on top of every app icon (each app's snow cap has its own shape), then melts slowly while you're in an app. Each part has its own switch, plus Pile Height and Build-Up Speed.\n- **Where**: lock screen and home screen, apps optional. Touches pass straight through. Hidden in landscape and while StandBy shows.\n- **Battery**: pauses in Low Power Mode. **Winter Only** limits the snow to December through February.\n\nSettings \u203a Snowfall. Every setting applies live, no respring.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 12,
+     "itemSize": "{160, 244}",
+     "screenshots": [
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.snowfall/screenshots/1-lock-screen.png",
+       "accessibilityText": "Snow on the lock screen, piling up along the bottom"
+      },
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.snowfall/screenshots/2-home-screen.png",
+       "accessibilityText": "Snow builds up on every app icon and the dock (decorations from Festive)"
+      },
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.snowfall/screenshots/3-settings.png",
+       "accessibilityText": "Settings \u203a Snowfall"
+      }
+     ]
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version",
+     "text": "0.2.0"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer",
+     "text": "devcodex"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Tested on",
+     "text": "iPhone XR, iOS 16.6, Dopamine (rootless)"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Package",
+     "text": "com.devcodex.snowfall"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "Changelog",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.2.0 \u00b7 2026-12-03",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- First public release.\n- Snow builds up on the home screen too: along the bottom, on the dock and on every app icon. It melts slowly while you're in an app.\n- New Build-Up Speed setting.",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}

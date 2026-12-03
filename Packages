@@ -1,3 +1,41 @@
+Package: com.devcodex.snowfall
+Name: Snowfall
+Description: Snow over your lock screen and home screen, with depth, wind, gusts, flake styles and colours. Snow builds up along the bottom of the lock screen, and on the home screen along the bottom, on the dock and on your app icons. Many settings.
+Maintainer: devcodex
+Author: devcodex
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Installed-Size: 520
+Filename: debs/com.devcodex.snowfall_0.2.0_iphoneos-arm64.deb
+Size: 61978
+MD5sum: bbd48e784cb36b47db19ff4cb983bfa7
+SHA1: 42eb649dfb84c71a05734c4c083d1ae03232598e
+SHA256: 80d591e42068f2fc510a626eacd73607c925b10db93b773c83471713c2309476
+Icon: https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.snowfall/icon.png
+Depiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.snowfall/
+SileoDepiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.snowfall/depiction.json
+
+Package: com.devcodex.festive
+Name: Festive
+Description: Christmas lights across the top of the screen, decorations on your app icons (Santa hats, ornaments, candy canes, holly and bows) and a countdown to Christmas on the lock screen.
+Maintainer: devcodex
+Author: devcodex
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 0.1.2
+Installed-Size: 524
+Filename: debs/com.devcodex.festive_0.1.2_iphoneos-arm64.deb
+Size: 62166
+MD5sum: f13ff971a50117be8928382d913f0581
+SHA1: 276667a463559675a0c004cbbcfc5d7d76dd5a31
+SHA256: bfc442c554f316c36418424e80b133907f8cb4a0bf1c3216e783f8bac7fd1a81
+Icon: https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.festive/icon.png
+Depiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.festive/
+SileoDepiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.festive/depiction.json
+
 Package: com.devcodex.notchisland
 Name: Notch Island
 Description: A Dynamic Island-style pill that grows out of the notch: now playing with controls, charging and the silent switch.

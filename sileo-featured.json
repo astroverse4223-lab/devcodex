@@ -4,6 +4,18 @@
  "itemCornerRadius": 10,
  "banners": [
   {
+   "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.snowfall/banner.png",
+   "title": "Snowfall",
+   "package": "com.devcodex.snowfall",
+   "hideShadow": false
+  },
+  {
+   "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.festive/banner.png",
+   "title": "Festive",
+   "package": "com.devcodex.festive",
+   "hideShadow": false
+  },
+  {
    "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.notchisland/banner.png",
    "title": "Notch Island",
    "package": "com.devcodex.notchisland",
