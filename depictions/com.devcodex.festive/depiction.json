@@ -46,7 +46,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "0.1.2"
+     "text": "0.1.3"
     },
     {
      "class": "DepictionTableTextView",
@@ -69,6 +69,16 @@
    "class": "DepictionStackView",
    "tabname": "Changelog",
    "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.1.3 \u00b7 2026-12-03",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Settings: slider numbers are no longer cut off (0.55 showed as 0.5).",
+     "useSpacing": true
+    },
     {
      "class": "DepictionSubheaderView",
      "title": "0.1.2 \u00b7 2026-12-03",
