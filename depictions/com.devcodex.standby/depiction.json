@@ -1,0 +1,68 @@
+{
+ "minVersion": "0.4",
+ "class": "DepictionTabView",
+ "headerImage": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.standby/banner.png",
+ "tintColor": "#FF9F0A",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "Details",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "A bedside clock for iOS 16. When your iPhone is **charging, locked and turned on its side**, StandBy covers the lock screen with a big clock and date, and the screen stays awake.\n\n- **Clock**: Rounded, Thin or Neon, in your choice of color.\n- **Side panel**: the song that's playing, with artwork, progress and play/pause, back and next buttons, or your battery level when nothing is playing.\n- **Night mode**: everything turns a dim red from 10 PM to 7 AM.\n- **Screen**: stays on while StandBy shows, or sleeps after 1, 5 or 15 minutes.\n- Calls, alarms, the passcode screen and Control Center always show on top. Tap it to hide it.\n- Works with rotation lock on. No hooks into iOS: it only adds its own window.\n\nSettings \u203a StandBy, with a 10-second Preview. Every setting applies live, no respring.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version",
+     "text": "0.1.1"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer",
+     "text": "devcodex"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Tested on",
+     "text": "iPhone XR, iOS 16.6, Dopamine (rootless)"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Package",
+     "text": "com.devcodex.standby"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "Changelog",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.1.1 \u00b7 2026-12-03",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- First public release.\n- Diagnostics keep their history across resprings.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.1.0 \u00b7 2026-12-03",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Bedside clock with now playing or battery, night mode and keep-awake.",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}

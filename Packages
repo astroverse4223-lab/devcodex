@@ -1,3 +1,22 @@
+Package: com.devcodex.standby
+Name: StandBy
+Description: A bedside clock while your iPhone charges on its side: big clock, now playing with controls or battery, night mode, and the screen stays awake.
+Maintainer: devcodex
+Author: devcodex
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 0.1.1
+Installed-Size: 508
+Filename: debs/com.devcodex.standby_0.1.1_iphoneos-arm64.deb
+Size: 53488
+MD5sum: 503e81db64609223ecf36567d27c796e
+SHA1: 2349bc4ffb5a065873c1e11c39078eddf56b6351
+SHA256: 9e885540324eba91d6a4603f999b69d21c79d19c3820a7bc11eed83024c863b2
+Icon: https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.standby/icon.png
+Depiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.standby/
+SileoDepiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.standby/depiction.json
+
 Package: com.devcodex.edgelight
 Name: EdgeLight
 Description: Glowing screen edges: an always-on glow (solid, breathe, rainbow, color cycle) plus a burst in the app color on notifications.
