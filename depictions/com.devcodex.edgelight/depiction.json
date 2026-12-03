@@ -1,0 +1,78 @@
+{
+ "minVersion": "0.4",
+ "class": "DepictionTabView",
+ "headerImage": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.edgelight/banner.png",
+ "tintColor": "#30D158",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "Details",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Glowing screen edges for your iPhone.\n\n- **Always-on glow** around the screen: Solid, Breathe, flowing Rainbow or Color Cycle, with color, brightness and speed.\n- **Notification glow**: light runs around the edges in the app's own color when a notification arrives (Pulse, Comets or Rainbow).\n- Touches pass straight through, so apps work normally underneath.\n- Shows on the lock screen, home screen and in apps. Every setting applies live, no respring.\n\nSettings \u203a EdgeLight.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version",
+     "text": "0.2.1"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer",
+     "text": "devcodex"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Tested on",
+     "text": "iPhone XR, iOS 16.6, Dopamine (rootless)"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Package",
+     "text": "com.devcodex.edgelight"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "Changelog",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.2.1 \u00b7 2026-12-03",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Published by devcodex: now **EdgeLight** (`com.devcodex.edgelight`). Replaces the earlier XRCS EdgeLight test build; settings carry over.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.2.0 \u00b7 2026-12-03",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Always-on glow: Solid, Breathe, Rainbow and Color Cycle, with color, brightness and speed.\n- Notification glow has its own switch and plays on top of the always-on glow.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.1.0 \u00b7 2026-12-03",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- First release: notification edge lighting in the app's color, with Pulse, Comets and Rainbow styles.",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}

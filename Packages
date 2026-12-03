@@ -1,0 +1,41 @@
+Package: com.devcodex.edgelight
+Name: EdgeLight
+Description: Glowing screen edges: an always-on glow (solid, breathe, rainbow, color cycle) plus a burst in the app color on notifications.
+Maintainer: devcodex
+Author: devcodex
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Conflicts: com.xrlab.xrcs.edgelight
+Replaces: com.xrlab.xrcs.edgelight
+Architecture: iphoneos-arm64
+Version: 0.2.1
+Installed-Size: 492
+Filename: debs/com.devcodex.edgelight_0.2.1_iphoneos-arm64.deb
+Size: 58062
+MD5sum: 8750ca6e550202b001f804967727f969
+SHA1: ee5e0080f2d7df0bdb491e7c75963a1f535a95ce
+SHA256: eb44b352bc9f0053ab46d6afab3cdc416bd580a45a7a499e666f6fb9715e5fdd
+Icon: https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.edgelight/icon.png
+Depiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.edgelight/
+SileoDepiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.edgelight/depiction.json
+
+Package: com.devcodex.betapopup
+Name: BetaPopup
+Description: Hides the "A new iOS update is now available. Please update from the iOS beta" popup on iOS 16 beta builds. Toggle in Settings.
+Maintainer: devcodex
+Author: devcodex
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.xrlab.xrcs.betapopup
+Replaces: com.xrlab.xrcs.betapopup
+Architecture: iphoneos-arm64
+Version: 0.1.4
+Installed-Size: 436
+Filename: debs/com.devcodex.betapopup_0.1.4_iphoneos-arm64.deb
+Size: 34260
+MD5sum: e665ac0694df7d64b048b2a12061b9f2
+SHA1: 5a6faf05639a509d0aba41a90439ca5b0fb90252
+SHA256: f639096c87336dc47bd3c10c6b5a7bbf6696743666a801a9ad585f680ad8502f
+Icon: https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.betapopup/icon.png
+Depiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.betapopup/
+SileoDepiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.betapopup/depiction.json

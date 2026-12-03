@@ -1,0 +1,27 @@
+Origin: devcodex
+Label: devcodex
+Suite: stable
+Version: 1.0
+Codename: ios
+Date: Thu, 03 Dec 2026 07:30:52 UTC
+Architectures: iphoneos-arm64
+Components: main
+Description: Tweaks by devcodex for rootless jailbreaks.
+MD5Sum:
+ 29ffbc66473552f0518a2401d48a6f4c 1950 Packages
+ f6dfdd67a3c850ed77901aa26c046317 788 Packages.gz
+ 654f5c556a882010e80a760e5c1759e0 931 Packages.bz2
+ 9523784133729df6ac587e8f9558d5a6 848 Packages.xz
+ db6f950da680fe389fec5cbf93791b61 781 Packages.zst
+SHA1:
+ 066548512856f26372a18f4026cb921901008b3d 1950 Packages
+ 632819ca0c1dc50b9e78189bbe6765d04c9c43b6 788 Packages.gz
+ a60525ccf3b6a19be5c90f64c9cdd6b6096b5a9f 931 Packages.bz2
+ 86075ca58d97b8a5767dd3e8642a0b33e976c461 848 Packages.xz
+ e2715ce0f82ba0c4941f3ba99e8618bd95680609 781 Packages.zst
+SHA256:
+ 34b1ce995dca292d8abad53ff3c80933032a1b0bd69444670ed17ed527237b5d 1950 Packages
+ 2cfda62672993ea3705398a0a8e8f0c5dfe3d043cd2230afd67c3aad47d360ce 788 Packages.gz
+ 892ee1a119a9a327a9e48ff643bf4b23a4f860ac3d3453fb62bb64f740540cad 931 Packages.bz2
+ 8372f6b72faab0577315b918149dee634efe5b208e05bc2aa3c16841423919ba 848 Packages.xz
+ 8c7f221c292f057f37950efbeb6bc3605615430d03bfcd04819f54c767611972 781 Packages.zst
