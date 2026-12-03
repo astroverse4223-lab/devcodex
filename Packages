@@ -1,3 +1,22 @@
+Package: com.devcodex.slosh
+Name: Slosh
+Description: Your dock fills with liquid up to your battery level. Tilt or jolt your iPhone and it sloshes and settles; it bubbles while charging. Colors, wobble and more in Settings.
+Maintainer: devcodex
+Author: devcodex
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 0.1.1
+Installed-Size: 480
+Filename: debs/com.devcodex.slosh_0.1.1_iphoneos-arm64.deb
+Size: 54346
+MD5sum: 4d6cd2ccf1c9236631a26815889dab1e
+SHA1: 6fb0b64bee0cb3f50255ba167ca474db5e6ca704
+SHA256: b3380362fcfa97583ebedf69526408be36276ff346922250f6e955f69fc42adc
+Icon: https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.slosh/icon.png
+Depiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.slosh/
+SileoDepiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.slosh/depiction.json
+
 Package: com.devcodex.snowfall
 Name: Snowfall
 Description: Snow over your lock screen and home screen, with depth, wind, gusts, flake styles and colours. Snow builds up along the bottom of the lock screen, and on the home screen along the bottom, on the dock and on your app icons. Many settings.

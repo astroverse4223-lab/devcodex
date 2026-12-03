@@ -3,25 +3,25 @@ Label: devcodex
 Suite: stable
 Version: 1.0
 Codename: ios
-Date: Thu, 03 Dec 2026 19:50:53 UTC
+Date: Thu, 03 Dec 2026 20:44:02 UTC
 Architectures: iphoneos-arm64
 Components: main
 Description: Tweaks by devcodex for rootless jailbreaks.
 MD5Sum:
- 88d5f3c6a70dc3ebc9cf3f56f395bd50 5758 Packages
- 5a931dbce14ab4b933a8309ecccc30cb 1702 Packages.gz
- f6c0942eff52286a4aa1a060afb8e9e1 1857 Packages.bz2
- 030ce666e19314f691685c97e90ec3b4 1720 Packages.xz
- a5a97bd64273e19039bce7ae9c76ea6c 1674 Packages.zst
+ f68f9fd2407867852ecff113b5101361 6692 Packages
+ 1fbe858967b4859f04bf26a6a88b66e6 1930 Packages.gz
+ 534e74ec45a93b28df5179be0dee8627 2068 Packages.bz2
+ 8221efc51196ec4385ecf3563d75fde7 1928 Packages.xz
+ 47f1b6da6912740b9eccc764e22d08ec 1887 Packages.zst
 SHA1:
- 9c51898a157386b079dea588062d376a492c142f 5758 Packages
- d6f82d69c4aaa49b5469538b1dbd091c5e9c2431 1702 Packages.gz
- 811b69061c12fdb43543d74cb7d99aea7619f812 1857 Packages.bz2
- 30972a8fce739cf825fcd21a8386307c5b61b3cd 1720 Packages.xz
- ae409fd2c1772261d79b43098c1a15229ffc1371 1674 Packages.zst
+ d029812c3ec514c60af9d887b726668acdb0c00c 6692 Packages
+ 0f8c73067a175de84348721c62efeaa1dbcc4b5d 1930 Packages.gz
+ 4b4b9602f7a32aa62be2c1caf8cb3ad0589a2d57 2068 Packages.bz2
+ 55069b35dc778dc272a85892ad1efa1ccb9918ac 1928 Packages.xz
+ 47de5bbd90fa9168c4501c26045cdad4843a8a98 1887 Packages.zst
 SHA256:
- 2d3b9d315617f060ee9c3dcf96fff7d4e07cb75eef815aa57f37f4e78c9f1375 5758 Packages
- eed0925fceae7922fd46f6a006ab22b4ceaa7e798812d3b67bd3efb2de305e33 1702 Packages.gz
- 771002ce1500df95c11b78046c46f0711b6cb390025c298aeeefeb8b1f8abe32 1857 Packages.bz2
- ddbbfbaf243145dea9ab5880706b1a648779560fd192f735c29ce52656ae5fbe 1720 Packages.xz
- 115cfbc6f2a1faea1b8ae2c6f7b3534907eb28f688f8a9f68f56dcdc23524479 1674 Packages.zst
+ fc5be5ce2898540fdcf4bf90a5e18d4e3b347fcd3a24c25f715f8937f8bc2694 6692 Packages
+ 635b40e5e46a53d5010338273052eec5b70802d0ad26f363ed69b11d89a9ddbd 1930 Packages.gz
+ 1aee091316e48d52bd9dc6ae28fee76377ca58056685db06c39f96f9946079c3 2068 Packages.bz2
+ 41b39a6d359e7f36446b8de91b9fb781986cd0d37b779ca2c97de80fc910526e 1928 Packages.xz
+ f47289018a228350540938f4c7dbd8070fd285fcacfbee429ab71fcc55f988cb 1887 Packages.zst

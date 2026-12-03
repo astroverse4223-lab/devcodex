@@ -4,6 +4,12 @@
  "itemCornerRadius": 10,
  "banners": [
   {
+   "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.slosh/banner.png",
+   "title": "Slosh",
+   "package": "com.devcodex.slosh",
+   "hideShadow": false
+  },
+  {
    "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.snowfall/banner.png",
    "title": "Snowfall",
    "package": "com.devcodex.snowfall",
