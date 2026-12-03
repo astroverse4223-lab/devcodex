@@ -6,13 +6,13 @@ Author: devcodex
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
 Architecture: iphoneos-arm64
-Version: 0.2.0
+Version: 0.2.1
 Installed-Size: 520
-Filename: debs/com.devcodex.snowfall_0.2.0_iphoneos-arm64.deb
-Size: 61978
-MD5sum: bbd48e784cb36b47db19ff4cb983bfa7
-SHA1: 42eb649dfb84c71a05734c4c083d1ae03232598e
-SHA256: 80d591e42068f2fc510a626eacd73607c925b10db93b773c83471713c2309476
+Filename: debs/com.devcodex.snowfall_0.2.1_iphoneos-arm64.deb
+Size: 61934
+MD5sum: d80e395de9852460e690d241041600fb
+SHA1: 0471f20784d2916fdaaf4d0b6105f8b2ee19b831
+SHA256: 9a558c8907c9f802898bdcbbd91683385ce1db1d5915fd73ffe2944e45a9fd48
 Icon: https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.snowfall/icon.png
 Depiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.snowfall/
 SileoDepiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.snowfall/depiction.json

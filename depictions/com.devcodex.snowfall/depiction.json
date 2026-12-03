@@ -10,7 +10,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Snow over your lock screen and home screen, drawn by iOS's own particle engine (Core Animation).\n\n- **Snowflakes**: Realistic, Crystals, Soft or Sparkle, in White, Icy Blue, Lavender, Gold, Pink or Rainbow, with an optional glow. **Depth Effect** adds small, slow flakes far away and big, soft ones close up.\n- **Amount, size, variety and opacity**: from a few flakes to a blizzard.\n- **Motion**: fall speed, wind to the left or right, gusts, sway and spin.\n- **Build-up**: snow piles up along the bottom of the lock screen while it's showing. On the home screen it builds along the bottom, on the dock and on top of every app icon (each app's snow cap has its own shape), then melts slowly while you're in an app. Each part has its own switch, plus Pile Height and Build-Up Speed.\n- **Where**: lock screen and home screen, apps optional. Touches pass straight through. Hidden in landscape and while StandBy shows.\n- **Battery**: pauses in Low Power Mode. **Winter Only** limits the snow to December through February.\n\nSettings \u203a Snowfall. Every setting applies live, no respring.",
+     "markdown": "Snow over your lock screen and home screen, drawn by iOS's own particle engine (Core Animation).\n\n- **Snowflakes**: Realistic, Crystals, Soft or Sparkle, in White, Icy Blue, Lavender, Gold, Pink or Rainbow, with an optional glow. **Depth Effect** adds small, slow flakes far away and big, soft ones close up.\n- **Amount, size, variety and opacity**: from a few flakes to a blizzard.\n- **Motion**: fall speed, wind to the left or right, gusts, sway and spin.\n- **Build-up**: snow piles up along the bottom of the lock screen while it's showing. On the home screen it builds along the bottom, on the dock and on top of every app icon (each app's snow cap has its own shape), then melts slowly while you're in an app. Each part has its own switch, plus Pile Height and Build-Up Speed.\n- **Where**: lock screen and home screen, apps optional. **Behind Icons** lets the home screen snow fall between your wallpaper and your icons. Touches pass straight through. Hidden in landscape and while StandBy shows.\n- **Battery**: pauses in Low Power Mode. **Winter Only** limits the snow to December through February.\n\nSettings \u203a Snowfall. Every setting applies live, no respring.",
      "useSpacing": true
     },
     {
@@ -38,7 +38,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "0.2.0"
+     "text": "0.2.1"
     },
     {
      "class": "DepictionTableTextView",
@@ -61,6 +61,16 @@
    "class": "DepictionStackView",
    "tabname": "Changelog",
    "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.2.1 \u00b7 2026-12-03",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Behind Icons works: the home screen snow now falls between your wallpaper and your icons (it stayed in front before).",
+     "useSpacing": true
+    },
     {
      "class": "DepictionSubheaderView",
      "title": "0.2.0 \u00b7 2026-12-03",
