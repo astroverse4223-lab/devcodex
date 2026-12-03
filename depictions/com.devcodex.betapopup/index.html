@@ -30,6 +30,12 @@ td{padding:9px 0;border-top:1px solid #1a2033}
 td:first-child{color:#9aa3b8;width:38%}
 h2{margin-top:30px;font-size:19px}
 footer{margin-top:40px;color:#5d667c;font-size:13px}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:6px 0 14px;margin:18px 0 4px;scroll-snap-type:x mandatory}
+.shots figure{margin:0;flex:none;scroll-snap-align:start;width:min-content}
+.shots img{display:block;max-width:80vw;height:auto;border-radius:18px;border:1px solid #ffffff18;
+ background:#0b1020}
+code{font-family:ui-monospace,Menlo,monospace;font-size:.88em;background:#0d1222;padding:1px 5px;border-radius:5px}
+.shots figcaption{font-size:13px;color:#9aa3b8;margin-top:7px}
 </style></head>
 <body style="--tint:#FF375F"><main>
 <div class="hero"><img src="https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.betapopup/banner.png" alt=""></div>
@@ -38,7 +44,9 @@ footer{margin-top:40px;color:#5d667c;font-size:13px}
 <p>iOS 16 beta builds show <strong>&quot;A new iOS update is now available. Please update from the iOS 16 beta.&quot;</strong> every time you unlock. This hides it.</p>
 <ul><li>One small hook in SpringBoard, installed only when the iOS build matches what it was made for. Anything else is left alone.</li><li>Turn it on or off live in Settings › BetaPopup.</li></ul>
 <p>Only useful on iOS 16 beta firmware.</p>
+<div class="shots"><figure><img src="https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.betapopup/screenshots/1-settings.png" alt="Settings › BetaPopup" width="285" height="230" loading="lazy"><figcaption>Settings › BetaPopup</figcaption></figure></div>
 <table><tr><td>Version</td><td>0.1.4</td></tr><tr><td>Developer</td><td>devcodex</td></tr><tr><td>Tested on</td><td>iPhone XR, iOS 16.6 beta, Dopamine (rootless)</td></tr><tr><td>Package</td><td>com.devcodex.betapopup</td></tr></table>
-<h2>Changelog</h2><h3>0.1.4 · 2026-12-03</h3><ul><li>Published by devcodex: now <strong>BetaPopup</strong> (`com.devcodex.betapopup`). Replaces the earlier XRCS BetaPopup test build; settings carry over.</li></ul><h3>0.1.3 · 2026-12-03</h3><ul><li>New Settings icon.</li></ul><h3>0.1.2 · 2026-12-03</h3><ul><li>Fixed a Settings crash on the Respring button.</li></ul><h3>0.1.1 · 2026-12-02</h3><ul><li>First public build.</li></ul>
+
+<h2>Changelog</h2><h3>0.1.4 · 2026-12-03</h3><ul><li>Published by devcodex: now <strong>BetaPopup</strong> (<code>com.devcodex.betapopup</code>). Replaces the earlier XRCS BetaPopup test build; settings carry over.</li></ul><h3>0.1.3 · 2026-12-03</h3><ul><li>New Settings icon.</li></ul><h3>0.1.2 · 2026-12-03</h3><ul><li>Fixed a Settings crash on the Respring button.</li></ul><h3>0.1.1 · 2026-12-02</h3><ul><li>First public build.</li></ul>
 <footer>devcodex · <a href="https://astroverse4223-lab.github.io/devcodex/">repository</a></footer>
 </main></body></html>

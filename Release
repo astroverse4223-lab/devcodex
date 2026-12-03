@@ -3,7 +3,7 @@ Label: devcodex
 Suite: stable
 Version: 1.0
 Codename: ios
-Date: Thu, 03 Dec 2026 16:39:21 UTC
+Date: Thu, 03 Dec 2026 17:34:53 UTC
 Architectures: iphoneos-arm64
 Components: main
 Description: Tweaks by devcodex for rootless jailbreaks.

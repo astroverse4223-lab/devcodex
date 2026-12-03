@@ -14,6 +14,21 @@
      "useSpacing": true
     },
     {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 12,
+     "itemSize": "{877, 160}",
+     "screenshots": [
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.notchisland/screenshots/1-compact.png",
+       "accessibilityText": "Music playing: album art beside the notch, bars in the song's color"
+      },
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.notchisland/screenshots/2-media-card.png",
+       "accessibilityText": "Tap the island for the media card"
+      }
+     ]
+    },
+    {
      "class": "DepictionSeparatorView"
     },
     {

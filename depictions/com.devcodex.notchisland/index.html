@@ -30,6 +30,12 @@ td{padding:9px 0;border-top:1px solid #1a2033}
 td:first-child{color:#9aa3b8;width:38%}
 h2{margin-top:30px;font-size:19px}
 footer{margin-top:40px;color:#5d667c;font-size:13px}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:6px 0 14px;margin:18px 0 4px;scroll-snap-type:x mandatory}
+.shots figure{margin:0;flex:none;scroll-snap-align:start;width:min-content}
+.shots img{display:block;max-width:80vw;height:auto;border-radius:18px;border:1px solid #ffffff18;
+ background:#0b1020}
+code{font-family:ui-monospace,Menlo,monospace;font-size:.88em;background:#0d1222;padding:1px 5px;border-radius:5px}
+.shots figcaption{font-size:13px;color:#9aa3b8;margin-top:7px}
 </style></head>
 <body style="--tint:#BF5AF2"><main>
 <div class="hero"><img src="https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.notchisland/banner.png" alt=""></div>
@@ -38,7 +44,9 @@ footer{margin-top:40px;color:#5d667c;font-size:13px}
 <p>A Dynamic Island for the notch. A black pill grows out of the notch when something is happening, then tucks back in.</p>
 <ul><li><strong>Now Playing</strong>: the album art beside the notch and moving bars in the song&#x27;s color. Tap it for a card with the song, progress and play/pause, back and next.</li><li><strong>Charging</strong>: a green bolt and your battery level when you plug in.</li><li><strong>Silent Switch</strong>: a bell for Ring or Silent, in place of iOS&#x27;s ringer banner.</li><li>A soft glow in the album&#x27;s or alert&#x27;s color, and it works on the lock screen too (both optional).</li><li>Hides in landscape and while StandBy shows.</li></ul>
 <p>Settings › Notch Island, with a Preview button. Every setting applies live, no respring. The notch size comes from iOS itself; made and tested on the iPhone XR, other notched iPhones are untested.</p>
+<div class="shots"><figure><img src="https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.notchisland/screenshots/1-compact.png" alt="Music playing: album art beside the notch, bars in the song&#x27;s color" width="640" height="117" loading="lazy"><figcaption>Music playing: album art beside the notch, bars in the song&#x27;s color</figcaption></figure><figure><img src="https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.notchisland/screenshots/2-media-card.png" alt="Tap the island for the media card" width="496" height="230" loading="lazy"><figcaption>Tap the island for the media card</figcaption></figure></div>
 <table><tr><td>Version</td><td>0.1.0</td></tr><tr><td>Developer</td><td>devcodex</td></tr><tr><td>Tested on</td><td>iPhone XR, iOS 16.6, Dopamine (rootless)</td></tr><tr><td>Package</td><td>com.devcodex.notchisland</td></tr></table>
+
 <h2>Changelog</h2><h3>0.1.0 · 2026-12-03</h3><ul><li>First public release: now playing with a media card, charging and the silent switch.</li></ul>
 <footer>devcodex · <a href="https://astroverse4223-lab.github.io/devcodex/">repository</a></footer>
 </main></body></html>

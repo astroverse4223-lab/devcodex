@@ -14,6 +14,17 @@
      "useSpacing": true
     },
     {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 12,
+     "itemSize": "{198, 160}",
+     "screenshots": [
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.betapopup/screenshots/1-settings.png",
+       "accessibilityText": "Settings \u203a BetaPopup"
+      }
+     ]
+    },
+    {
      "class": "DepictionSeparatorView"
     },
     {

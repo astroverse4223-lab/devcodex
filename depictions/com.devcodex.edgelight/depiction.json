@@ -14,6 +14,21 @@
      "useSpacing": true
     },
     {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 12,
+     "itemSize": "{160, 346}",
+     "screenshots": [
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.edgelight/screenshots/1-home-screen.png",
+       "accessibilityText": "Rainbow glow on the home screen"
+      },
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.edgelight/screenshots/2-settings.png",
+       "accessibilityText": "Settings \u203a EdgeLight"
+      }
+     ]
+    },
+    {
      "class": "DepictionSeparatorView"
     },
     {
