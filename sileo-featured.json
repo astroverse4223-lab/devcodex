@@ -4,6 +4,12 @@
  "itemCornerRadius": 10,
  "banners": [
   {
+   "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.sandglass/banner.png",
+   "title": "Sandglass",
+   "package": "com.devcodex.sandglass",
+   "hideShadow": false
+  },
+  {
    "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.slosh/banner.png",
    "title": "Slosh",
    "package": "com.devcodex.slosh",

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sandglass</title><style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;
+ background:#05060c;color:#e9ecf5}
+main{max-width:720px;margin:0 auto;padding:28px 20px 64px}
+a{color:var(--tint,#64D2FF);text-decoration:none}
+.hero{border-radius:22px;overflow:hidden;background:#0b1020;margin-bottom:22px}
+.hero img{display:block;width:100%}
+.head{display:flex;align-items:center;gap:16px;margin:6px 0 18px}
+.head img{width:72px;height:72px;border-radius:17px}
+.head h1{margin:0;font-size:26px}
+.head p{margin:2px 0 0;color:#9aa3b8}
+.buttons{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 26px}
+.btn{display:inline-block;padding:11px 18px;border-radius:12px;background:var(--tint,#30D158);color:#04110a;
+ font-weight:600}
+.btn.alt{background:#1a2033;color:#e9ecf5}
+.card{display:flex;gap:14px;align-items:center;padding:14px;border-radius:16px;background:#0d1222;
+ margin-bottom:12px;color:inherit}
+.card img{width:58px;height:58px;border-radius:13px;flex:none}
+.card b{display:block}
+.card span{color:#9aa3b8;font-size:14px}
+.url{font-family:ui-monospace,Menlo,monospace;background:#0d1222;padding:10px 12px;border-radius:10px;
+ word-break:break-all;color:#c8d0e4}
+table{width:100%;border-collapse:collapse;margin-top:18px}
+td{padding:9px 0;border-top:1px solid #1a2033}
+td:first-child{color:#9aa3b8;width:38%}
+h2{margin-top:30px;font-size:19px}
+footer{margin-top:40px;color:#5d667c;font-size:13px}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:6px 0 14px;margin:18px 0 4px;scroll-snap-type:x mandatory}
+.shots figure{margin:0;flex:none;scroll-snap-align:start;width:min-content}
+.shots img{display:block;max-width:80vw;height:auto;border-radius:18px;border:1px solid #ffffff18;
+ background:#0b1020}
+code{font-family:ui-monospace,Menlo,monospace;font-size:.88em;background:#0d1222;padding:1px 5px;border-radius:5px}
+.shots figcaption{font-size:13px;color:#9aa3b8;margin-top:7px}
+</style></head>
+<body style="--tint:#D4A537"><main>
+<div class="hero"><img src="https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.sandglass/banner.png" alt=""></div>
+<div class="head"><img src="https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.sandglass/icon.png" alt="">
+<div><h1>Sandglass</h1><p>A falling-sand hourglass on your lock screen and home screen that pours when you tilt your iPhone</p></div></div>
+<p>An hourglass of real falling sand on your lock screen and home screen. Every grain is simulated, so the sand slides, piles up and pours the way sand does.</p>
+<ul><li><strong>Tilt</strong>: tilt or turn your iPhone and the sand follows gravity. Lay it flat and the sand falls toward the bottom of the screen.</li><li><strong>Counts Down</strong>: Day Left (the top holds what&#x27;s left of today, and at midnight the hourglass turns over), Battery (the top holds your battery level, and grains go back up while it charges) or Timer (a real 1 to 60 minute hourglass; turn your iPhone over and it runs the other way).</li><li><strong>Show On</strong>: the lock screen (at the bottom, between the flashlight and camera buttons), the home screen (behind your icons: top, middle or just above the dock) or both.</li><li><strong>Look</strong>: Desert, Rose, Ocean, Snow, Obsidian or Rainbow sand; a Wood, Brass, Silver or Onyx frame; three sizes.</li><li><strong>Battery</strong>: nothing runs with an app open or the screen off. The sand is redrawn only while it moves. Pause in Low Power Mode (on by default) turns the motion sensor off, and the sand still keeps time.</li></ul>
+<p>Settings › Sandglass. Every setting applies live, no respring.</p>
+<div class="shots"><figure><img src="https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.sandglass/screenshots/1-home.png" alt="Behind the icons on the home screen, just above the dock (snow from Snowfall, icon decorations from Festive)" width="297" height="420" loading="lazy"><figcaption>Behind the icons on the home screen, just above the dock (snow from Snowfall, icon decorations from Festive)</figcaption></figure><figure><img src="https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.sandglass/screenshots/2-lock.png" alt="On the lock screen, counting down what&#x27;s left of the day (countdown from Festive)" width="333" height="420" loading="lazy"><figcaption>On the lock screen, counting down what&#x27;s left of the day (countdown from Festive)</figcaption></figure><figure><img src="https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.sandglass/screenshots/3-settings.png" alt="Settings › Sandglass: where it shows, what it counts down, sand and frame" width="202" height="420" loading="lazy"><figcaption>Settings › Sandglass: where it shows, what it counts down, sand and frame</figcaption></figure><figure><img src="https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.sandglass/screenshots/4-settings-more.png" alt="Settings › Sandglass: size, tilt and battery" width="315" height="420" loading="lazy"><figcaption>Settings › Sandglass: size, tilt and battery</figcaption></figure></div>
+<table><tr><td>Version</td><td>0.1.2</td></tr><tr><td>Developer</td><td>devcodex</td></tr><tr><td>Tested on</td><td>iPhone XR, iOS 16.6, Dopamine (rootless)</td></tr><tr><td>Package</td><td>com.devcodex.sandglass</td></tr></table>
+
+<h2>Changelog</h2><h3>0.1.2 · 2026-12-03</h3><ul><li>First public release.</li></ul>
+<footer>devcodex · <a href="https://astroverse4223-lab.github.io/devcodex/">repository</a></footer>
+</main></body></html>

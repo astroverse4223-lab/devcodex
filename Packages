@@ -1,3 +1,22 @@
+Package: com.devcodex.sandglass
+Name: Sandglass
+Description: An hourglass of real falling sand on your lock screen. Tilt your iPhone and it pours; it counts down your day, your battery or a timer. Sand colors, frames and sizes in Settings.
+Maintainer: devcodex
+Author: devcodex
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 0.1.2
+Installed-Size: 516
+Filename: debs/com.devcodex.sandglass_0.1.2_iphoneos-arm64.deb
+Size: 56738
+MD5sum: 0102afacdd006d24bd7abd7ddf27c674
+SHA1: e592918d8bb8fc4ed33eb66743defa1c013135f5
+SHA256: a122c50fa9dc52d58e99a9d3389f10fa79fc9e6568fbf294323f13a40cda0ab9
+Icon: https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.sandglass/icon.png
+Depiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.sandglass/
+SileoDepiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.sandglass/depiction.json
+
 Package: com.devcodex.slosh
 Name: Slosh
 Description: Your dock fills with liquid up to your battery level. Tilt or jolt your iPhone and it sloshes and settles; it bubbles while charging. Colors, wobble and more in Settings.

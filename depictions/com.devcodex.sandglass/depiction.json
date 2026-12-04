@@ -1,0 +1,81 @@
+{
+ "minVersion": "0.4",
+ "class": "DepictionTabView",
+ "headerImage": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.sandglass/banner.png",
+ "tintColor": "#D4A537",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "Details",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "An hourglass of real falling sand on your lock screen and home screen. Every grain is simulated, so the sand slides, piles up and pours the way sand does.\n\n- **Tilt**: tilt or turn your iPhone and the sand follows gravity. Lay it flat and the sand falls toward the bottom of the screen.\n- **Counts Down**: Day Left (the top holds what's left of today, and at midnight the hourglass turns over), Battery (the top holds your battery level, and grains go back up while it charges) or Timer (a real 1 to 60 minute hourglass; turn your iPhone over and it runs the other way).\n- **Show On**: the lock screen (at the bottom, between the flashlight and camera buttons), the home screen (behind your icons: top, middle or just above the dock) or both.\n- **Look**: Desert, Rose, Ocean, Snow, Obsidian or Rainbow sand; a Wood, Brass, Silver or Onyx frame; three sizes.\n- **Battery**: nothing runs with an app open or the screen off. The sand is redrawn only while it moves. Pause in Low Power Mode (on by default) turns the motion sensor off, and the sand still keeps time.\n\nSettings \u203a Sandglass. Every setting applies live, no respring.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 12,
+     "itemSize": "{160, 226}",
+     "screenshots": [
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.sandglass/screenshots/1-home.png",
+       "accessibilityText": "Behind the icons on the home screen, just above the dock (snow from Snowfall, icon decorations from Festive)"
+      },
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.sandglass/screenshots/2-lock.png",
+       "accessibilityText": "On the lock screen, counting down what's left of the day (countdown from Festive)"
+      },
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.sandglass/screenshots/3-settings.png",
+       "accessibilityText": "Settings \u203a Sandglass: where it shows, what it counts down, sand and frame"
+      },
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.sandglass/screenshots/4-settings-more.png",
+       "accessibilityText": "Settings \u203a Sandglass: size, tilt and battery"
+      }
+     ]
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version",
+     "text": "0.1.2"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer",
+     "text": "devcodex"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Tested on",
+     "text": "iPhone XR, iOS 16.6, Dopamine (rootless)"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Package",
+     "text": "com.devcodex.sandglass"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "Changelog",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.1.2 \u00b7 2026-12-03",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- First public release.",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}
