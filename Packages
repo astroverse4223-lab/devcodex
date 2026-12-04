@@ -1,3 +1,22 @@
+Package: com.devcodex.aquarium
+Name: Aquarium
+Description: Fish swim behind your home screen icons and lock screen clock, with bubbles, swaying plants and light rays. Reef, freshwater or goldfish tanks; shake to scatter them.
+Maintainer: devcodex
+Author: devcodex
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 552
+Filename: debs/com.devcodex.aquarium_0.1.0_iphoneos-arm64.deb
+Size: 68354
+MD5sum: b04e89f22c9f639dc6d488720a85703a
+SHA1: 1b3f9e57a94335715dbb38110a6c1ca39cf16cd2
+SHA256: a00d458e2679a40c7990dd3ea6316e7fc86eb819cbf5d1e1161c79422cc5239f
+Icon: https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.aquarium/icon.png
+Depiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.aquarium/
+SileoDepiction: https://astroverse4223-lab.github.io/devcodex/depictions/com.devcodex.aquarium/depiction.json
+
 Package: com.devcodex.sandglass
 Name: Sandglass
 Description: An hourglass of real falling sand on your lock screen. Tilt your iPhone and it pours; it counts down your day, your battery or a timer. Sand colors, frames and sizes in Settings.

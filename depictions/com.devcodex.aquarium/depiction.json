@@ -1,0 +1,81 @@
+{
+ "minVersion": "0.4",
+ "class": "DepictionTabView",
+ "headerImage": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.aquarium/banner.png",
+ "tintColor": "#1F8FC8",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "Details",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "An aquarium behind your home screen icons and your lock screen's clock. The fish swim on their own: they cruise across, turn around, stop to hover now and then, and neon tetras swim as a school.\n\n- **Tanks**: Reef (clownfish, blue tangs and yellow tangs), Freshwater (a school of neon tetras with angelfish), Goldfish, or Mixed. Few, Some or Many fish, with Fish Size and Swimming Speed sliders.\n- **Show On**: the home screen (behind your icons, above the dock), the lock screen (behind the clock and notifications) or both.\n- **The tank**: bubbles rising from the bottom, seaweed swaying in the corners, light rays from the surface and a Light or Deep water tint. Each can be turned off.\n- **Shake**: give your iPhone a quick shake and the fish dart away, then calm down.\n- **Battery**: nothing runs with an app open or the screen off. The bubbles, plants and light are animated by the system's renderer, so only the fish are updated each frame. Save Power in Low Power Mode (on by default) halves the frame rate and turns the motion sensor off.\n\nSettings \u203a Aquarium. Every setting applies live, no respring.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 12,
+     "itemSize": "{160, 346}",
+     "screenshots": [
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.aquarium/screenshots/1-home.png",
+       "accessibilityText": "Behind the icons on the home screen (hourglass from Sandglass, snow from Snowfall, icon decorations from Festive)"
+      },
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.aquarium/screenshots/2-lock.png",
+       "accessibilityText": "Behind the clock on the lock screen (hourglass from Sandglass, snow from Snowfall, lights and countdown from Festive)"
+      },
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.aquarium/screenshots/3-settings.png",
+       "accessibilityText": "Settings \u203a Aquarium: where it shows, the tank, fish size and speed"
+      },
+      {
+       "url": "https://astroverse4223-lab.github.io/devcodex/assets/com.devcodex.aquarium/screenshots/4-settings-more.png",
+       "accessibilityText": "Settings \u203a Aquarium: bubbles, plants, light, water tint, shake and battery"
+      }
+     ]
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version",
+     "text": "0.1.0"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer",
+     "text": "devcodex"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Tested on",
+     "text": "iPhone XR, iOS 16.6, Dopamine (rootless)"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Package",
+     "text": "com.devcodex.aquarium"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "Changelog",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.1.0 \u00b7 2026-12-03",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- First public release.",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}
